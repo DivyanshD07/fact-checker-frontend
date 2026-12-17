@@ -1,0 +1,266 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"src\\app\\layout.tsx","import":"Atkinson_Hyperlegible","arguments":[{"subsets":["latin"],"weight":["400","700"],"variable":"--font-atkinson","display":"swap"}],"variableName":"body"} ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* latin-ext */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/d57a24ec54448a8e-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/bc08e10e1c60a660-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/7c309a1f4c99f6b1-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(/_next/static/media/9816a0e0ed309b6c-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'Atkinson Hyperlegible Fallback';src: local("Arial");ascent-override: 95.60%;descent-override: 29.18%;line-gap-override: 0.00%;size-adjust: 99.37%
+}.__className_de3fe8 {font-family: 'Atkinson Hyperlegible', 'Atkinson Hyperlegible Fallback';font-style: normal
+}.__variable_de3fe8 {--font-atkinson: 'Atkinson Hyperlegible', 'Atkinson Hyperlegible Fallback'
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[14].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"src\\app\\layout.tsx","import":"Young_Serif","arguments":[{"subsets":["latin"],"weight":"400","variable":"--font-young-serif","display":"swap"}],"variableName":"title"} ***!
+  \********************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* latin-ext */
+@font-face {
+  font-family: 'Young Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/1ab789535f7dc6ba-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Young Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/_next/static/media/59df03d642d74c2d-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: 'Young Serif Fallback';src: local("Times New Roman");ascent-override: 83.16%;descent-override: 29.10%;line-gap-override: 0.00%;size-adjust: 125.78%
+}.__className_be20bd {font-family: 'Young Serif', 'Young Serif Fallback';font-weight: 400;font-style: normal
+}.__variable_be20bd {--font-young-serif: 'Young Serif', 'Young Serif Fallback'
+}
+
+/*!*****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/app/globals.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************/
+:root {
+  --ground: #e8ede6;
+  --panel: #f4f7f1;
+  --ink: #16224a;
+  --ink-soft: #4a5478;
+  --line: #c3ccc0;
+  --ok: #2b7a74;
+  --diff: #b03a48;
+  --alt: #c48a1c;
+  --alt-bg: #f6ecd4;
+  --font-body: var(--font-atkinson), "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-title: var(--font-young-serif), "Young Serif", Georgia, "Times New Roman", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #121a36;
+    --panel: #1a2446;
+    --ink: #e8ede6;
+    --ink-soft: #a8b2d0;
+    --line: #34406b;
+    --ok: #55b5ad;
+    --diff: #e0707c;
+    --alt: #e0aa45;
+    --alt-bg: #2a2a3a;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--ok); outline-offset: 3px; }
+
+.site-header { padding: 18px 20px 0; max-width: 700px; margin: 0 auto; }
+.wordmark {
+  background: none; border: 0; padding: 0; text-decoration: none;
+  font-family: var(--font-title); font-size: 1.1rem; color: var(--ink-soft);
+}
+
+.page { max-width: 700px; margin: 0 auto; padding: 28px 20px 96px; }
+
+h1 {
+  font-family: var(--font-title); font-weight: 400;
+  font-size: clamp(1.9rem, 5.5vw, 2.7rem); line-height: 1.15;
+  margin: 0 0 16px; text-wrap: balance;
+}
+h2 { font-family: var(--font-title); font-weight: 400; font-size: 1.45rem; margin: 48px 0 12px; }
+p { margin: 0 0 16px; max-width: 62ch; }
+
+.lede, .subtitle { color: var(--ink-soft); font-size: 1.1rem; }
+.subtitle { margin-top: -6px; }
+.year { color: var(--ink-soft); font-weight: 700; margin-bottom: 4px; }
+
+.back {
+  display: inline-block; background: none; border: 0; padding: 0; margin-bottom: 20px;
+  color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px;
+}
+
+/* Home */
+.story-list { list-style: none; padding: 0; margin: 32px 0 0; }
+.story-link {
+  display: block; width: 100%; text-align: left; color: inherit; text-decoration: none;
+  background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--ok);
+  padding: 20px 22px; border-radius: 4px;
+}
+.story-link:hover { border-left-color: var(--alt); }
+.story-title { display: block; font-family: var(--font-title); font-size: 1.6rem; line-height: 1.2; }
+.story-sub { display: block; margin-top: 4px; color: var(--ink-soft); }
+.story-meta { display: block; margin-top: 10px; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* Overview */
+.overview { font-size: 1.12rem; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); grid-gap: 0; gap: 0; margin: 28px 0; border-top: 1px solid var(--line); }
+.facts div { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-size: 0.9rem; color: var(--ink-soft); }
+.facts dd { margin: 2px 0 0; font-weight: 700; }
+.howto { color: var(--ink-soft); }
+
+/* Progress path: one tick per step */
+.progress { margin-bottom: 28px; }
+.progress ol { list-style: none; display: flex; gap: 4px; padding: 0; margin: 0 0 6px; }
+.progress li { flex: 1 1; height: 6px; background: var(--line); border-radius: 3px; }
+.progress li.done { background: var(--ok); }
+.progress li.now { background: var(--alt); }
+.progress li.left { background: var(--line); outline: 2px dashed var(--alt); outline-offset: -2px; }
+.progress.drift p { color: var(--alt); font-weight: 700; }
+.progress p { margin: 0; font-size: 0.9rem; color: var(--ink-soft); }
+
+/* Play */
+.narrative { font-size: 1.12rem; }
+.prompt { margin-top: 28px; font-weight: 700; }
+.choices { list-style: none; padding: 0; margin: 0; display: grid; grid-gap: 12px; gap: 12px; }
+.choice {
+  width: 100%; text-align: left; padding: 16px 18px;
+  background: var(--panel); border: 2px solid var(--ink); border-radius: 4px;
+  transition: background 0.15s, transform 0.15s;
+}
+.choice:hover:not(:disabled) { background: var(--ink); color: var(--ground); }
+.choice:disabled { opacity: 0.55; cursor: wait; }
+
+.picked { margin: 28px 0 14px; padding-left: 14px; border-left: 3px solid var(--ink); }
+.picked span { display: block; font-size: 0.9rem; color: var(--ink-soft); }
+
+.drift-tag {
+  display: inline-block; margin: 0 0 8px; padding: 2px 10px;
+  font-weight: 700; color: var(--ink); background: var(--alt-bg); border: 2px dashed var(--alt); border-radius: 4px;
+}
+.bridge {
+  background: var(--panel); border: 1px solid var(--line); border-left: 8px solid var(--ok);
+  border-radius: 4px; padding: 22px 24px; margin: 8px 0; animation: reveal 0.35s ease-out;
+}
+.bridge .verdict { color: var(--ok); }
+
+/* Fact check reveal: the edge colour carries the verdict */
+.factcheck {
+  background: var(--panel); border: 1px solid var(--line); border-left: 8px solid var(--ink-soft);
+  border-radius: 4px; padding: 22px 24px; margin: 8px 0 8px;
+  animation: reveal 0.35s ease-out;
+}
+.factcheck.ok { border-left-color: var(--ok); }
+.factcheck.diff { border-left-color: var(--diff); }
+.factcheck.alt { border-left-color: var(--alt); }
+.verdict { font-family: var(--font-title); font-weight: 400; font-size: 1.5rem; margin: 0 0 12px; }
+.factcheck.ok .verdict { color: var(--ok); }
+.factcheck.diff .verdict { color: var(--diff); }
+.factcheck.alt .verdict { color: var(--alt); }
+.lead-label { font-weight: 700; margin-bottom: 4px; }
+.disagree ul { margin: 0 0 16px; padding-left: 20px; max-width: 62ch; }
+.sources { font-size: 0.9rem; color: var(--ink-soft); margin-bottom: 0; }
+.sources a { color: inherit; }
+
+.whatif {
+  margin-top: 20px; padding: 16px 18px;
+  background: var(--alt-bg); border: 2px dashed var(--alt); border-radius: 4px;
+}
+.whatif h4 { font-family: var(--font-title); font-weight: 400; font-size: 1.15rem; margin: 0 0 8px; }
+.whatif p:last-child { margin-bottom: 0; }
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.btn {
+  display: inline-block; text-decoration: none; text-align: center;
+  padding: 13px 26px; border-radius: 4px; font-weight: 700;
+  background: var(--ink); color: var(--ground); border: 2px solid var(--ink);
+}
+.btn.secondary { background: transparent; color: var(--ink); }
+.btn:hover:not(:disabled) { filter: brightness(1.15); }
+.btn:disabled { opacity: 0.55; cursor: wait; }
+
+/* Status */
+.status { color: var(--ink-soft); margin-top: 24px; }
+.status.error { border-left: 4px solid var(--diff); padding: 4px 0 4px 14px; color: var(--ink); }
+
+/* Summary */
+.score { font-size: 1.2rem; margin: 28px 0 0; }
+.score strong { font-family: var(--font-title); font-weight: 400; font-size: 2.2rem; }
+.picks { list-style: none; padding: 0; margin: 0; }
+.picks li { padding: 12px 0 12px 16px; border-left: 5px solid var(--ink-soft); margin-bottom: 10px; }
+.picks li.ok { border-left-color: var(--ok); }
+.picks li.diff { border-left-color: var(--diff); }
+.picks li.alt { border-left-color: var(--alt); }
+.picks p { margin: 0 0 2px; }
+.pick-where { font-weight: 700; }
+.pick-real { color: var(--ink-soft); }
+.pick-tag { font-size: 0.9rem; color: var(--ink-soft); }
+.others { list-style: none; padding: 0; margin: 0; }
+.others li { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.others span { display: block; font-size: 0.95rem; color: var(--ink-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  .factcheck, .bridge { animation: none; }
+  .choice { transition: none; }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .factcheck { padding: 18px 16px; }
+}
+
